@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the ForestSAR paper when using this benchmark."
+title: "ForestSAR"
+type: dataset
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/setchin/ForestSAR"
+authors:
+  - family-names: Wang
+    given-names: Jialiang
+  - family-names: Wang
+    given-names: Pei
+  - family-names: Wang
+    given-names: Maonan
+  - family-names: Li
+    given-names: Yuhan
+  - family-names: Chen
+    given-names: Xi
+  - family-names: Chen
+    given-names: Ben M.
+preferred-citation:
+  type: conference-paper
+  title: "ForestSAR: A Video-Native UAV Thermal Benchmark for Missing Person Detection under Canopy Occlusion"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  authors:
+    - family-names: Wang
+      given-names: Jialiang
+    - family-names: Wang
+      given-names: Pei
+    - family-names: Wang
+      given-names: Maonan
+    - family-names: Li
+      given-names: Yuhan
+    - family-names: Chen
+      given-names: Xi
+    - family-names: Chen
+      given-names: Ben M.

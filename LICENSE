@@ -1,0 +1,29 @@
+ForestSAR
+Creative Commons Attribution-NonCommercial 4.0 International
+SPDX-License-Identifier: CC-BY-NC-4.0
+
+The ForestSAR authors license their original contributions in this release
+under the Creative Commons Attribution-NonCommercial 4.0 International
+licence. The licence applies to the released dataset, annotations, original
+documentation and utilities, and the authors' rights in the fine-tuned
+parameters, subject to any additional upstream terms.
+
+Legal code
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+Summary
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Give appropriate credit to the authors, link to the licence and indicate
+any changes you make. Use the material for noncommercial purposes only.
+The linked legal code governs use.
+
+The paper and its figures retain their publication rights. Third-party
+implementations, pretrained weights, datasets and other material retain
+their own terms. This notice grants no additional rights over them.
+
+Attribution
+Jialiang Wang, Pei Wang, Maonan Wang, Yuhan Li, Xi Chen, and Ben M. Chen.
+ForestSAR: A Video-Native UAV Thermal Benchmark for Missing Person
+Detection under Canopy Occlusion. AAAI, 2027.
+https://github.com/setchin/ForestSAR

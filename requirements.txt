@@ -1,0 +1,5 @@
+# Python 3.11. Install in a clean virtual environment.
+numpy>=1.26,<3
+opencv-python-headless==4.11.0.86
+pycocotools==2.0.11
+safetensors>=0.5,<1
