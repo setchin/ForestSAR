@@ -27,6 +27,30 @@ To reproduce all nine rows, place the nine compressed files under `/data/downloa
 python tools/reproduce.py /data/ForestSAR /data/downloads/weights
 ```
 
+## Run a checkpoint on the test split
+
+For **YOLO26-n** and **YOLOv8-n**, the public files are sufficient to run fresh inference on all 2,272 test frames. Use a separate Python 3.11 environment with [PyTorch and torchvision](https://pytorch.org/get-started/locally/) for your hardware. The example uses CUDA device 0 and writes new predictions outside the downloaded weights directory.
+
+```bash
+python -m pip install ultralytics==8.4.63 opencv-python==4.11.0.86 numpy==1.26.4 pycocotools==2.0.11 safetensors "gdown>=5.2"
+python tools/download.py dataset --file ForestSAR-annotations.zip --file ForestSAR-images-test.zip
+python tools/download.py weights --file yolo26n.safetensors --file yolov8n.safetensors
+python -m zipfile -e downloads/dataset/ForestSAR-annotations.zip downloads
+python -m zipfile -e downloads/dataset/ForestSAR-images-test.zip downloads
+python tools/validate_ultralytics.py downloads/ForestSAR downloads/weights --model yolo26n --output outputs/yolo26n.json.gz
+python tools/evaluate.py downloads/ForestSAR outputs/yolo26n.json.gz --conditions
+```
+
+For YOLOv8-n, replace `yolo26n` with `yolov8n` in the last two commands. Use a new output path on each run. The validator may create label caches in the extracted dataset. The other seven configurations require the [model-specific adapters](weights.md#inspect-or-load).
+
+### Why the validation settings matter
+
+The benchmark uses `model.val()` on each clip, then pools detections by their original image IDs before scoring. The script checks that every target was processed exactly once. It uses FP32, a batch size of 32, confidence 0.001 and a limit of 100 detections per image. YOLOv8-n applies NMS at IoU 0.7. YOLO26-n uses its end-to-end prediction head.
+
+With `imgsz=640`, `rect=True` and stride 32, a 1280 × 1024 image is resized to 640 × 512. Validation adds 16 pixels on every side, producing a **544 × 672** tensor (height × width). A plain `predict()` call can produce a different input shape and different scores. The single-input examples in the weight bundle test that a model loads and runs. Use the validation protocol above for benchmarking.
+
+Fresh scores can differ slightly with hardware and library versions. In a Windows check with PyTorch 2.5.1, torchvision 0.20.1, CUDA 12.1 and an RTX 3070 Laptop GPU, the downloaded weights produced 18.74% AP for YOLOv8-n and 19.03% for YOLO26-n. The archived detections give 18.74% and 19.02% respectively. Use `tools/reproduce.py` to check the archived results at the reported precision.
+
 ## Conditions
 
 The three size columns use COCO area ranges. Visibility and local contrast each group **whole clips**. Each group pools the predictions and ground truth from six clips, including all empty targets. Averaging the individual clip AP values would answer a different question.

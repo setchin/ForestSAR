@@ -4,6 +4,8 @@
 
 The nine validation-selected checkpoints correspond to the detector rows of Table 2. Each file contains tensors for a one-class detector. The architecture, parameter count, required reference frames and input transformations matter when loading a checkpoint.
 
+[Run YOLO26-n or YOLOv8-n on the full test split](evaluation.md#run-a-checkpoint-on-the-test-split) using the public files, or [replay one evaluation](downloads.md#reproduce-one-result) without a GPU.
+
 | Configuration | Input frames | Weights | AP₅₀:₉₅ |
 |:--|--:|:--|--:|
 | YOLOX-s | 1 | `yolox_s.safetensors` | 5.42 |

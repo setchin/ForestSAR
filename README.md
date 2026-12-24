@@ -84,7 +84,7 @@ Table 2 of the paper reports COCO bounding-box metrics in percent. The test set 
 | TransVOD++ | 3 | **38.72** | 10.02 | 16.27 | **28.41** |
 | TransVOD++ | 5 | 38.32 | **10.81** | **16.39** | 28.39 |
 
-Bold marks the best result within the single-frame or video group. [Download the table as CSV](benchmarks/paper.csv) or [evaluate your own detections](docs/evaluation.md).
+Bold marks the best result within the single-frame or video group. [Download the table as CSV](benchmarks/paper.csv), [run YOLO26-n or YOLOv8-n on the test split](docs/evaluation.md#run-a-checkpoint-on-the-test-split) or [evaluate your own detections](docs/evaluation.md).
 
 ![Three consecutive frames comparing the ground truth with four detectors on a forest trail.](assets/detections.png)
 
