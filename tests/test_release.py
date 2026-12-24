@@ -178,6 +178,21 @@ class Publication(unittest.TestCase):
             ids = Counter(bool(x.get("id")) for x in files.values())
             self.assertEqual(len(ids), 1, f"Partial links in {kind}")
 
+    def test_download_tables_cover_every_file_once(self):
+        items = release_files.read_catalog()
+        tables = release_files.make_table(items)
+        for kind, files in items.items():
+            section = tables.split("## " + kind.title() + "\n", 1)[1].split("\n## ", 1)[0]
+            rows = [line for line in section.splitlines() if line.startswith("| `")]
+            self.assertEqual(len(rows), len(files))
+            for name, entry in files.items():
+                matches = [line for line in rows if line.startswith(f"| `{name}` |")]
+                self.assertEqual(len(matches), 1)
+                if entry.get("id"):
+                    self.assertIn(f"https://drive.google.com/file/d/{entry['id']}/view", matches[0])
+                else:
+                    self.assertIn("Pending upload", matches[0])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -45,18 +45,37 @@ def read_catalog():
 
 def make_table(catalog):
     lines = []
-    for kind in ("dataset", "weights"):
-        lines += ["## " + kind.title(), "", "| File | Size | Google Drive |",
-                  "|:--|--:|:--|"]
-        for name, info in sorted(catalog[kind].items()):
-            fid = info.get("id")
-            link = f"[Download](https://drive.google.com/file/d/{fid}/view)" if fid else "Pending upload"
-            size = "—"
-            if "bytes" in info:
-                n = info["bytes"]
-                size = f"{n / 1e6:,.2f} MB" if n >= 1e6 else f"{n:,} B"
-            lines.append(f"| `{name}` | {size} | {link} |")
-        lines.append("")
+    sections = {
+        "dataset": [
+            ("Annotations", lambda name: name == "ForestSAR-annotations.zip"),
+            ("Images", lambda name: name.startswith("ForestSAR-images-")),
+            ("Videos", lambda name: name.startswith("ForestSAR-videos-")),
+            ("Dataset metadata", lambda name: True),
+        ],
+        "weights": [
+            ("Checkpoints", lambda name: name.endswith(".safetensors")),
+            ("Predictions", lambda name: name.startswith("predictions/")),
+            ("Model tools and metadata", lambda name: True),
+        ],
+    }
+    for kind, groups in sections.items():
+        lines += ["## " + kind.title(), ""]
+        remaining = dict(catalog[kind])
+        for heading, matches in groups:
+            names = sorted(name for name in remaining if matches(name))
+            if not names:
+                continue
+            lines += ["### " + heading, "", "| File | Size | Google Drive |", "|:--|--:|:--|"]
+            for name in names:
+                info = remaining.pop(name)
+                fid = info.get("id")
+                link = f"[Download](https://drive.google.com/file/d/{fid}/view)" if fid else "Pending upload"
+                size = "—"
+                if "bytes" in info:
+                    n = info["bytes"]
+                    size = f"{n / 1e6:,.2f} MB" if n >= 1e6 else f"{n:,} B"
+                lines.append(f"| `{name}` | {size} | {link} |")
+            lines.append("")
     return "\n".join(lines).rstrip()
 
 

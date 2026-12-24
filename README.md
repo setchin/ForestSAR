@@ -11,7 +11,7 @@
 <sup>1</sup> The Chinese University of Hong Kong &nbsp; · &nbsp; <sup>2</sup> Hong Kong Centre for Logistics Robotics<br>
 \* Equal contribution &nbsp; · &nbsp; † Corresponding author
 
-[**Paper record**](https://www.mae.cuhk.edu.hk/~bmchen/conference.html) &nbsp; · &nbsp; [**Dataset**](docs/downloads.md) &nbsp; · &nbsp; [**Model weights**](docs/weights.md) &nbsp; · &nbsp; [**Evaluation**](docs/evaluation.md) &nbsp; · &nbsp; [**Citation**](#citation)
+[**Paper record**](https://www.mae.cuhk.edu.hk/~bmchen/conference.html) &nbsp; · &nbsp; [**Download dataset**](docs/downloads.md#dataset) &nbsp; · &nbsp; [**Model weights**](docs/weights.md) &nbsp; · &nbsp; [**Evaluation**](docs/evaluation.md) &nbsp; · &nbsp; [**Citation**](#citation)
 
 </div>
 
@@ -32,7 +32,16 @@ The flights took place in Hong Kong and Kazakhstan with volunteers in staged sea
 | Test | 18 | 2,272 | 3,374 | 780 |
 | **Total** | **180** | **22,781** | **45,008** | **5,536** |
 
-**Release status** · [Check availability and file checksums](docs/downloads.md). The download page tracks availability separately for the dataset and the nine model checkpoints.
+## Download ForestSAR
+
+| Google Drive files | Size | Contents |
+|:--|--:|:--|
+| [Annotations](docs/downloads.md#annotations) | 7.38 MB | COCO boxes with visibility levels, YOLO labels, frame map and test groups |
+| [Thermal images](docs/downloads.md#images) | 6.17 GB | 22,781 JPEGs sampled at 1 fps across all three splits |
+| [Thermal videos](docs/downloads.md#videos) | 22.78 GB | 180 clips at 30 fps in seven independently extractable archives |
+| [Checkpoints](docs/downloads.md#checkpoints) and [predictions](docs/downloads.md#predictions) | 1.38 GB | Nine trained models, saved detections, metrics and loading tools |
+
+To try the benchmark, [reproduce the YOLO26-n result](docs/downloads.md#reproduce-one-result) with an 8.26 MB download. For the complete release, see the [download instructions](docs/downloads.md) and [SHA-256 checksums](release/SHA256SUMS).
 
 - [Dataset guide](docs/dataset.md) · 30 fps thermal videos, 1280 × 1024 images, COCO annotations, YOLO labels and frame alignment.
 - [Visibility labels](docs/visibility.md) · Four levels, label provenance, imputation and the separate ratings used for the paper’s test groups.

@@ -2,160 +2,199 @@
   "dataset": {
     "ForestSAR-annotations.zip": {
       "bytes": 7375303,
+      "id": "1fIZ3YMSmkdOElwkTaTfC6Mf3Wnj1rHmK",
       "sha256": "5e3ace4672097131f44b53addb855e0fccb0109307f0e387436e8d13990d3e0b"
     },
     "ForestSAR-images-test.zip": {
       "bytes": 734053128,
+      "id": "1tip_hrxrWEE39I1FE5kQyyjtpDN7H3yc",
       "sha256": "aab2a89d54515032bd70ba9bf244437cb12e7b142e54d757670a9de3a41160c6"
     },
     "ForestSAR-images-train-01-of-02.zip": {
       "bytes": 3741394109,
+      "id": "1jfCJ14kMog-aqBD-4vqEM2ycZwzYXd9j",
       "sha256": "01d36c7e787a85e037d8471071b55a40cf77abde08d5c32378488a35d283c842"
     },
     "ForestSAR-images-train-02-of-02.zip": {
       "bytes": 1121796704,
+      "id": "1WapOo1_L17k8v7UUkeuwGIylJgG0xtZo",
       "sha256": "fe347aba1bbbf409a32a81d9b5c4af7416373d04c96896e3d9d49765c2d57c5f"
     },
     "ForestSAR-images-val.zip": {
       "bytes": 577206360,
+      "id": "1j8vsc5lfIwfITfKOOEvwNJvRcpIUWC7p",
       "sha256": "05a27a3b6c241f085e6eb58c762ea487dc36403d7ec9da9c307935c79632cbe7"
     },
     "ForestSAR-videos-test.zip": {
       "bytes": 2272172435,
+      "id": "1xgtqdCCVpj-iiCjTlKKTsQutodeOBDLa",
       "sha256": "8fd35f1270818eec5f4f976d9e7f01176a317ffecb809acdf9b3338f7167dccd"
     },
     "ForestSAR-videos-train-01-of-05.zip": {
       "bytes": 3744829066,
+      "id": "1Y-jq8dZRd3c1rHxb9r-hvQL1smdbGo2y",
       "sha256": "4d1bc2d033150adc23f9a282848612547265d7626302102188e9db938725d91a"
     },
     "ForestSAR-videos-train-02-of-05.zip": {
       "bytes": 3686307797,
+      "id": "1Qxth--aP8IoJo9iZWXbP9ouKVmM4hJD4",
       "sha256": "efe732e6f7582918ede4b9b227505165f71aea1076b9b81f051c10f05809d0e6"
     },
     "ForestSAR-videos-train-03-of-05.zip": {
       "bytes": 3599569511,
+      "id": "1MgqWyhE3IH2iPurDmT_XkzDg7mqKLQPE",
       "sha256": "d2cd395fae328c5706e95a10527fe3b335a185bc65e0e5bea0fae7e5ed126349"
     },
     "ForestSAR-videos-train-04-of-05.zip": {
       "bytes": 3700441525,
+      "id": "1KAy3d762qu7fZpA9rSBvCL3U5ScCB0bQ",
       "sha256": "99720a9400072318ffd849676700eb8e27c4b2b3a2d6c10c990a7167e81a5bdc"
     },
     "ForestSAR-videos-train-05-of-05.zip": {
       "bytes": 3502243932,
+      "id": "1sElBVWGYuQkMdfb0GO0K6MOLiEU-_fJO",
       "sha256": "6e95f7421e187740cb456b6116c23bbd645208b368379c5c2675de15633094c4"
     },
     "ForestSAR-videos-val.zip": {
       "bytes": 2278272313,
+      "id": "1EaeT2F8MtMn2wKGfh3KO3V3kcVR3oxn3",
       "sha256": "6940487552a8fb0feca0ed07baf8d03c530ab81df4102a8be9e2a1dab9fb363b"
     },
     "README.md": {
       "bytes": 8532,
+      "id": "1nkPq_Kvx6tWFnDCxIT2KgdBaep0ZuTBQ",
       "sha256": "3dd7b325e27b3b3678aa5c915fe4f92ca36fe5025fb92eeb2477d747c6a12334"
     },
     "SHA256SUMS": {
       "bytes": 1328,
+      "id": "1apltlUW1K2Z0B344afbYCxTpSw-3xUjn",
       "sha256": "6651f376f8bb45ebeee9e95d5cb1578926e0438c426cdad0dca17fce810b1eba"
     },
     "manifest.json": {
       "bytes": 4392,
+      "id": "1PeFizpYHkqIa-sDfFd-qY2GwnH26zoWj",
       "sha256": "44f7d68e579ec6649f5452841596e70897c4fccedc7e23c7f0b1717708906fa8"
     }
   },
   "weights": {
     "README.md": {
       "bytes": 5178,
+      "id": "1FPvH6YW3dtBZsVFkm2mi_Kha0NsC8IAd",
       "sha256": "a59840f8960fa613c0c87ced71c25d3e9cf529d7b8ba07d1d3c4451e7fa5d1fe"
     },
     "SHA256SUMS": {
       "bytes": 2053,
+      "id": "1kfbGGNxOtBZ9KG4TR1o6wm90_42eGKLP",
       "sha256": "ae060bb235d273e9e080e58b6b89f6f0790eaf5d8bd51229df81ada5796b3f5e"
     },
     "load_weights.py": {
       "bytes": 7337,
+      "id": "1r83fIu8PlvEqAEJ6f-po3zn087veqEsR",
       "sha256": "93c3607d3513474feae7ba307dd4b32325564fcdad140801a57efe616f03b89e"
     },
     "metrics.json": {
       "bytes": 20130,
+      "id": "1W40A_z2BFL8g2IAFyDWHuAnaFvyE3VW9",
       "sha256": "4338875d844ee36389b5517df6aa30bb5391116413e0b74d3edfb8b04f41e2e6"
     },
     "models.json": {
       "bytes": 4702,
+      "id": "1UweztRgyoFMUin0wKzx2Ew9x8zRpBhLr",
       "sha256": "66b88069aba18653c3db215f6a887d8f20c835165b70646de1a3d22f090fd8d7"
     },
     "osformer_n3.safetensors": {
       "bytes": 5011250,
+      "id": "1MYxOXesESFlYV7XjE0OyT5RvPpnhk0Ql",
       "sha256": "4e51e244608c6f0f3b9b2e3f9843dcd95a9731104a55807f7617805763d9b22b"
     },
     "predictions/osformer_n3.json.gz": {
       "bytes": 837611,
+      "id": "1LIOw25aCMTfgp3iCw6EGUYAwpB6hDQ6O",
       "sha256": "36086801eebd71bb61741325201f7970d19725debba59dc15dad4a71fd9c297e"
     },
     "predictions/rtdetrv2_s.json.gz": {
       "bytes": 8757232,
+      "id": "1v7XqP6RAaJ4DMFN0CcT208CGQ_7pS6vo",
       "sha256": "ff652c2d52fbd5936da9ce53e25ec1598e4c9aeceeefce0dfce23d5bc253ad2b"
     },
     "predictions/transvod_n3.json.gz": {
       "bytes": 8953504,
+      "id": "1XlZ5Zqf19BzZACRdAyp2R3kLZKgSCLM_",
       "sha256": "9a6c9bfbdbf6611d60d75edefe0083e9dccf085c4e46f99560cd81651bd9cfd3"
     },
     "predictions/transvod_n5.json.gz": {
       "bytes": 8942796,
+      "id": "1C0mKz-U_qvB_dlEBz9TaQbP49YN7XG-U",
       "sha256": "f76973cda5b1032bb8023542de08591949ad3615d58a8d5af62ab9d5a588d42b"
     },
     "predictions/yolo26n.json.gz": {
       "bytes": 887485,
+      "id": "1MEtaaAbirX8CGBG6r02FvkitPon9Hi35",
       "sha256": "94eacf6c690beedec8fd47fa552881be541d1cb1be57e19b3acc6bd2bb39d3e0"
     },
     "predictions/yolov8n.json.gz": {
       "bytes": 1347848,
+      "id": "1KxSTzp-vomCUN2yGHjccbMbmd-Jdqpzr",
       "sha256": "35cc819a42907c246257e74ed61de4974e26314d969e3c68993e12388025b7ab"
     },
     "predictions/yolovpp_n3.json.gz": {
       "bytes": 395544,
+      "id": "1IkozcLucUTKR9ocQVSIFF3W44JjS4u7-",
       "sha256": "63792bcba163df9d58b6846eaaa4a81b0022f82056f1f3e2381bf924a6936e1b"
     },
     "predictions/yolovpp_n5.json.gz": {
       "bytes": 805806,
+      "id": "119G3sRckUYTt87jJgCXmAX7gvTqffa1V",
       "sha256": "e2d1c853be024b7a822b5a808378a82d806bbb7c439db14f24174b2029f2ffea"
     },
     "predictions/yolox_s.json.gz": {
       "bytes": 2755762,
+      "id": "1JeV3_s9C2nAl4D5JLRfc5xPYRh7DczZB",
       "sha256": "f23e968b206d3bf4c51f142453cae2867ec2dd95c2759bede3e8ec3dbd189081"
     },
     "replay.py": {
       "bytes": 3330,
+      "id": "1mb3rf0ZUuwzrWMTEM0scbmktNf-fJPZz",
       "sha256": "aee7c8448c887844745834dce70e460551579c3beba92e733ee4bd87c8493587"
     },
     "rtdetrv2_s.safetensors": {
       "bytes": 80638208,
+      "id": "14qwIyNc4offMzmdEv9jc-2BDqKU9O91X",
       "sha256": "fc714a36d267f82a5d9ca729044a24d84102673602693379ad80a9dde036bddf"
     },
     "transvod_n3.safetensors": {
       "bytes": 581523416,
+      "id": "1-_aB-spjRU1VGKUZ7BRS0k0UB4NX-nx3",
       "sha256": "5b0a55f0441bc47e38fd2dde9d104fa389f2dcc83d3bf69697f2bfb95fac2b91"
     },
     "transvod_n5.safetensors": {
       "bytes": 581720792,
+      "id": "1lQWDGVLNRS9tWEdiotqlet8cmTwbRZ2U",
       "sha256": "c295e400f03a37824bd5af083e805565d5820651f2e2fdc247bdd16e1d1b7c5d"
     },
     "yolo26n.safetensors": {
       "bytes": 5114908,
+      "id": "1NO9q-mA4CQxRhRZq-0w-7GQ70Pb3QCv1",
       "sha256": "112e19dbda73aa0688003d8afb3394f020f698dab57b25b3d85356883915c7f1"
     },
     "yolov8n.safetensors": {
       "bytes": 6075790,
+      "id": "1do9Ljf-NCoD_tc9VaeVI6Nif61gnISCL",
       "sha256": "ec7f93ad41d1af4dc5c4f31850a62210bd14b0d18dc7de0fc0f0376d6f0bab0d"
     },
     "yolovpp_n3.safetensors": {
       "bytes": 22774832,
+      "id": "1pRogl0ihezp6qwhPMgTncwbgD1EGDjEv",
       "sha256": "04f67d920c1defb5a8a69daa296d35ebb78a8383948fe37bded3bcce76c8654e"
     },
     "yolovpp_n5.safetensors": {
       "bytes": 22774832,
+      "id": "10_KDl4V05FQDmZptwY2bLvo2U60QjwBR",
       "sha256": "fa2c8ff933503dcbba4456d2e80670ec867df2e7606b8215c57e17c26175f8b0"
     },
     "yolox_s.safetensors": {
       "bytes": 35892160,
+      "id": "1DebzHAl3VbW8QmEIvlL7qCjrB6wYalX7",
       "sha256": "53642dcf2415a21751246310dec503c68b96804ba7bf7d3d394b8c816b051440"
     }
   }

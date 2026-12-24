@@ -1,6 +1,6 @@
 # Model weights
 
-[Download weights and saved predictions](downloads.md#weights) · [Checksums](../release/SHA256SUMS) · [Evaluation](evaluation.md)
+[Download checkpoints](downloads.md#checkpoints) · [Saved predictions](downloads.md#predictions) · [Loaders and metadata](downloads.md#model-tools-and-metadata) · [Checksums](../release/SHA256SUMS) · [Evaluation](evaluation.md)
 
 The nine validation-selected checkpoints correspond to the detector rows of Table 2. Each file contains tensors for a one-class detector. The architecture, parameter count, required reference frames and input transformations matter when loading a checkpoint.
 
@@ -18,7 +18,14 @@ The nine validation-selected checkpoints correspond to the detector rows of Tabl
 
 ## Inspect or load
 
-The bundle includes a model inventory (`models.json`), framework-specific instructions (`README.md`), a strict loader (`load_weights.py`) and a prediction replay utility (`replay.py`). Use a separate environment for each framework. The general verification environment in this repository can inspect tensor names without importing any detector code.
+To download a single checkpoint, run these commands from the repository root. The download helper verifies the SHA-256 checksum of each file. Substitute any filename from the table above for `yolo26n.safetensors`.
+
+```bash
+python -m pip install "gdown>=5.2"
+python tools/download.py weights --output /data/downloads --file yolo26n.safetensors --file models.json --file load_weights.py --file replay.py --file README.md
+```
+
+The bundle includes a model inventory (`models.json`), framework-specific instructions (`README.md`), a strict loader (`load_weights.py`) and a prediction replay utility (`replay.py`). Keep both Python files together because the loader imports shared constants from the replay utility. Use a separate process for each model. The general verification environment in this repository can inspect tensor names without importing any detector code.
 
 ```bash
 python -m pip install -r requirements.txt
